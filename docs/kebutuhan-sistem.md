@@ -1,4 +1,4 @@
-﻿# Kebutuhan Sistem (SRS) — Vina Kacamata Chatbot
+# Kebutuhan Sistem (SRS) — Vina Kacamata Chatbot
 
 ## 1. Informasi Proyek & Ruang Lingkup
 - Nama Proyek: Otomasi Bot Layanan Pelanggan UMKM (Vina Kacamata)
@@ -12,9 +12,9 @@
 
 ## 3. Kebutuhan Fungsional
 - Modul M (Menu & Sesi): Mode manual (M2), cek sesi aktif (M2b), navigasi 0=Menu & 9=Admin, reset sesi 30 menit, salah input 3x eskalasi ke admin.
-- Modul M7/M8 (Katalog & Harga): Referensi Photochromic/Bluechromic; paket frame & estimasi waktu ditandai TBD.
-- Modul P (Pemesanan): Alur resep (P1–P3) / periksa mata (P4–P5), urutan P6 -> P7 -> P8 -> P9, wajib lunas di awal (P10/P10b), simpan No. Nota (P11–P13).
-- Modul S (Status & Garansi): Cek nota vs kontak (S1–S3), klaim garansi <= 30 hari (S6–S7), servis di luar garansi jasa gratis & komponen berbayar TBD (S8–S9).
+- Modul M7/M8 (Katalog & Harga): Referensi Photochromic/Bluechromic; estimasi waktu mengikuti lensa (lensa umum 30 menit, lensa khusus 2 minggu; tidak terpaku jenis frame).
+- Modul P (Pemesanan): Alur resep (P1–P3) / periksa mata (P4–P5), urutan P6 -> P7 -> P8 -> P9, wajib lunas di awal tanpa cicilan (P10/P10b), simpan No. Nota (P11–P13).
+- Modul S (Status & Garansi): Cek nota vs kontak (S1–S3), klaim garansi <= 30 hari (S6–S7), servis dalam garansi jasa & komponen ditanggung penjual; di luar garansi ditanggung pembeli (S8–S9).
 - Modul O (Otomatisasi): Notifikasi siap diambil, serah terima, pengingat H+25 (sekali), rekap harian 20.15 WIB.
 
 ## 4. Keamanan & Git Workflow
@@ -24,6 +24,6 @@
 ## 5. Checklist Konfirmasi TBD ke Pemilik
 | Kode | Item | Draf Saat Ini | Status |
 | :--- | :--- | :--- | :--- |
-| M7 | Paket frame & estimasi waktu | Bergantung stok toko (TBD) | Menunggu |
-| P10b | Batas waktu pembayaran | Wajib lunas; batas jam TBD | Menunggu |
-| S8 | Biaya komponen servis | Jasa gratis, komponen berbayar (TBD) | Menunggu |
+| M7 | Paket frame & estimasi waktu | Lensa umum 30 menit; lensa khusus 2 minggu (tidak terpaku jenis frame) | Terkonfirmasi |
+| P10b | Batas waktu pembayaran | Wajib lunas di awal; tidak boleh dicicil | Terkonfirmasi |
+| S8 | Biaya komponen servis | Dalam garansi: ditanggung penjual; luar garansi: ditanggung pembeli | Terkonfirmasi |
